@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-01T09:12:38-05:00</updated>
+  <updated>2026-12-02T09:11:59-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Wednesday, December 2, 2026: Starlink will bring about 1,000 satellites down under a new safety rule</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-02/"/>
+    <link rel="enclosure" type="application/pdf" length="826438" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-02/spacex-dispatch-2026-12-02.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-02/</id>
+    <published>2026-12-02T08:00:00-05:00</published>
+    <updated>2026-12-02T09:11:59-05:00</updated>
+    <summary type="html">&lt;p&gt;Starlink said Tuesday evening that it now requires every satellite to keep continuous contact with the ground and is commanding about 1,000 of them into a controlled deorbit to meet that standard, with reentries aimed over open ocean. Air New Zealand said it will offer free Starlink Wi-Fi on its jets starting in early 2027.&lt;/p&gt;&lt;p&gt;NROL-132 slipped again, to Friday afternoon from Vandenberg, putting two Falcon 9 launches on the same day. Ukrainian American groups asked the Federal Communications Commission to block SpaceX&#x27;s purchase of 800 MHz spectrum from Grain. SPCX slipped 0.3% to $137.50 on Tuesday.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Tuesday, December 1, 2026: NVIDIA unveils an orbital computer codesigned with SpaceX</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-01/"/>
