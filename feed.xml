@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-03T09:20:52-05:00</updated>
+  <updated>2026-12-04T08:59:37-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
-  <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Friday, December 4, 2026: CHORUS flies from Florida; Starship runs two launch campaigns at once</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-04/"/>
+    <link rel="enclosure" type="application/pdf" length="993578" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-04/spacex-dispatch-2026-12-04.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-04/</id>
+    <published>2026-12-04T08:00:00-05:00</published>
+    <updated>2026-12-04T08:59:37-05:00</updated>
+    <summary type="html">&lt;p&gt;A Falcon 9 launched MDA Space&#x27;s CHORUS radar satellites from Cape Canaveral at 7:55 a.m. EST Friday, and its booster landed back at the Cape on its 15th flight. NROL-132 is next, from California this afternoon. SpaceX is preparing Starship Flight 16 for mid-December from Starbase while Flight 17&#x27;s vehicles are readied to ship to Florida, &lt;a href=&quot;https://x.com/NASASpaceflight/status/2128681817087824295&quot;&gt;NASASpaceflight&lt;/a&gt; reported.&lt;/p&gt;&lt;p&gt;SpaceX offered to buy about 1,200 acres of state parkland around Starbase, Arizona&#x27;s attorney general pressed it for written guarantees on a planned data center, and Tesla&#x27;s chair said merger talks have not produced a deal. SPCX fell 0.8% to $138.74.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Thursday, December 3, 2026: Two Falcon 9 launches on Friday; Starship Flight 16 reported for Dec. 16</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-03/"/>
