@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-14T10:51:49-05:00</updated>
+  <updated>2026-12-15T09:07:32-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Tuesday, December 15, 2026: Flight 16 set for Sunday, with a try at catching both booster and ship</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-15/"/>
+    <link rel="enclosure" type="application/pdf" length="1149721" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-15/spacex-dispatch-2026-12-15.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-15/</id>
+    <published>2026-12-15T08:00:00-05:00</published>
+    <updated>2026-12-15T09:07:32-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX said on Monday that Starship Flight 16 could launch as early as Sunday, Dec. 20, in a 75-minute window opening at 4:00 p.m. EST, pending regulatory approval. Both Super Heavy and Starship will try to return to Starbase to be caught, which would be the first full recovery of an orbital launch system, and the ship will deploy 24 Starlink V3 satellites. In Ukraine, Kyivstar began letting iPhone users test satellite data over Starlink Direct to Cell.&lt;/p&gt;&lt;p&gt;SPCX rose 1.5% to $146.95 on Monday while the S&amp;amp;P 500 fell 1.15%, extending its five-session gain to 14.6%. Goldman Sachs reiterated its Buy rating and $245 price target on Monday morning, citing a &quot;6-to-1 upside-to-downside case,&quot; &lt;a href=&quot;https://www.investing.com/news/analyst-ratings/goldman-sachs-reiterates-buy-on-spacex-stock-keeps-245-target-93CH-5085280&quot;&gt;Investing.com&lt;/a&gt; reported. A Falcon 9 is to launch USSF-491 from California on Wednesday night.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, December 14, 2026: The first Super Heavy reaches Florida as Booster 23 fires for Flight 16</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-14/"/>
