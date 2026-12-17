@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-16T09:05:28-05:00</updated>
+  <updated>2026-12-17T10:50:45-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Thursday, December 17, 2026: The first Super Heavy reaches Florida&#x27;s Starship pad</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-17/"/>
+    <link rel="enclosure" type="application/pdf" length="798254" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-17/spacex-dispatch-2026-12-17.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-17/</id>
+    <published>2026-12-17T08:00:00-05:00</published>
+    <updated>2026-12-17T10:50:45-05:00</updated>
+    <summary type="html">&lt;p&gt;Booster 24 rolled overnight from SpaceX&#x27;s Gigabay at Kennedy Space Center and arrived at the Starship launch tower at Launch Complex 39A by 5:31 a.m. EST Thursday, &lt;a href=&quot;https://x.com/SpaceflightNow/status/2133510277006057843&quot;&gt;Spaceflight Now&lt;/a&gt; reported, the first Super Heavy to reach the Florida pad. SpaceX says tests there will include the first propellant loading on the new pad. In Texas, Starship Flight 16 remains set for Sunday at 4:00 p.m. EST.&lt;/p&gt;&lt;p&gt;A Falcon 9 launched the USSF-491 mission for the U.S. Space Force from Vandenberg at 1:19 a.m. EST, and its booster landed at sea. Musk called a Reuters report of a SpaceX AI chip with Broadcom &quot;not true.&quot; SPCX fell 1.37% to $147.21 on Wednesday as the S&amp;amp;P 500 rose 1.17%, and was at $149.84 in premarket trading at 8:55 a.m. EST Thursday, according to &lt;a href=&quot;https://stockanalysis.com/stocks/spcx/ratings/&quot;&gt;StockAnalysis&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, December 16, 2026: FAA licenses Starship Flight 16 for Sunday afternoon</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-16/"/>
