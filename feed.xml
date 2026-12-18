@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-17T10:50:45-05:00</updated>
+  <updated>2026-12-18T11:20:15-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Friday, December 18, 2026: Booster 24 stands on the Florida launch mount</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-18/"/>
+    <link rel="enclosure" type="application/pdf" length="1139083" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-18/spacex-dispatch-2026-12-18.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-18/</id>
+    <published>2026-12-18T08:00:00-05:00</published>
+    <updated>2026-12-18T11:20:15-05:00</updated>
+    <summary type="html">&lt;p&gt;Crews lifted Super Heavy Booster 24 onto the launch mount at Kennedy Space Center&#x27;s Launch Complex 39A on Thursday morning, and SpaceX says the pad&#x27;s first propellant loading operation is targeted for Friday. In Texas, Booster 23 began rolling out to the launch site early Friday ahead of Starship Flight 16, set for Sunday at 4:00 p.m. EST.&lt;/p&gt;&lt;p&gt;Starlink Group 15-21 moved from Saturday to Sunday at 3:45 p.m. EST; no reason was given. SPCX rose 3.53% to $152.41 on Thursday in a broad tech rally, and was at $152.71 in premarket trading at 8:40 a.m. EST Friday, according to &lt;a href=&quot;https://stockanalysis.com/stocks/spcx/ratings/&quot;&gt;StockAnalysis&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Thursday, December 17, 2026: The first Super Heavy reaches Florida&#x27;s Starship pad</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-17/"/>
