@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-18T11:20:15-05:00</updated>
+  <updated>2026-12-21T12:07:21-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Monday, December 21, 2026: Starship Flight 16 tries again today after a ground-side leak</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-21/"/>
+    <link rel="enclosure" type="application/pdf" length="966399" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-21/spacex-dispatch-2026-12-21.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-21/</id>
+    <published>2026-12-21T08:00:00-05:00</published>
+    <updated>2026-12-21T12:07:21-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX scrubbed Sunday&#x27;s Starship Flight 16 attempt after &quot;a significant leak in our ground side propellant system&quot; and is targeting Monday, with the same 75-minute window opening at 4:00 p.m. EST, &lt;a href=&quot;https://x.com/SpaceX/status/2134762953823904135&quot;&gt;SpaceX&lt;/a&gt; said. Over the weekend the company also finished the first propellant loading of Booster 24 on the Starship pad at Launch Complex 39A, and a Falcon 9 launched 24 Amazon Leo satellites from Cape Canaveral on Saturday.&lt;/p&gt;&lt;p&gt;This morning the Crew-13 astronauts moved their Dragon to another port on the International Space Station. SPCX rose 1.04% to $154.00 on Friday on volume nearly 3.7 times its 30-session average, and SpaceX offered to serve its federally subsidized rural broadband locations without taking subsidy money.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 18, 2026: Booster 24 stands on the Florida launch mount</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-18/"/>
