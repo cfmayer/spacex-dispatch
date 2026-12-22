@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-21T12:07:21-05:00</updated>
+  <updated>2026-12-22T08:59:38-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Tuesday, December 22, 2026: Starship catches its booster; Ship 43 is due back at Starbase today</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-22/"/>
+    <link rel="enclosure" type="application/pdf" length="684917" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-22/spacex-dispatch-2026-12-22.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-22/</id>
+    <published>2026-12-22T08:00:00-05:00</published>
+    <updated>2026-12-22T08:59:38-05:00</updated>
+    <summary type="html">&lt;p&gt;Starship Flight 16 lifted off from Starbase at 4:13 p.m. EST Monday, and about six and a half minutes later the launch tower caught Booster 23, the first catch of a third-generation Super Heavy, &lt;a href=&quot;https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/&quot;&gt;Spaceflight Now&lt;/a&gt; reported. Ship 43 reached orbit, deployed all 24 Starlink V3 satellites and is due to try a catch at the same tower this afternoon.&lt;/p&gt;&lt;p&gt;SpaceX also said it had put one share of Class A stock into each of 9.2 million Trump Accounts, matched by one share from Elon Musk. SPCX fell 1.45% to $151.77 on Monday, and a filing showed Musk gave 10 million shares to the accounts on Dec. 18.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, December 21, 2026: Starship Flight 16 tries again today after a ground-side leak</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-21/"/>
