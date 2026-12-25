@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-22T08:59:38-05:00</updated>
+  <updated>2026-12-25T08:27:22-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Wednesday, December 23, 2026: Starship comes home whole: SpaceX catches Ship 43 a day after its booster</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-23/"/>
+    <link rel="enclosure" type="application/pdf" length="756065" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-23/spacex-dispatch-2026-12-23.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-23/</id>
+    <published>2026-12-23T08:00:00-05:00</published>
+    <updated>2026-12-25T08:27:22-05:00</updated>
+    <summary type="html">&lt;p&gt;The launch tower at Starbase caught Ship 43 at about 2:46 p.m. EST Tuesday, roughly 22 and a half hours after liftoff and a day after it caught Booster 23, &lt;a href=&quot;https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/&quot;&gt;Spaceflight Now&lt;/a&gt; reported. SpaceX says it is the first time an orbital rocket has been recovered in its entirety. Elon Musk said both stages &quot;are in good shape and will be reflown.&quot;&lt;/p&gt;&lt;p&gt;A Falcon 9 is due to launch 27 Starlink satellites from California this afternoon, and two astronauts are to step outside the space station Thursday morning to start replacing a failed cooling pump. SPCX closed down 0.94% at $150.35 on Tuesday and was at $152.60 before today&#x27;s open.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Tuesday, December 22, 2026: Starship catches its booster; Ship 43 is due back at Starbase today</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-22/"/>
