@@ -1,14 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The SpaceX Dispatch</title>
-  <subtitle>Weekday briefing on SpaceX launches, Starship, Starlink, filings and stock</subtitle>
+  <subtitle>Independent weekday briefing on SpaceX, Starlink, Starship and SPCX</subtitle>
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-25T08:27:22-05:00</updated>
+  <updated>2026-12-25T09:03:18-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
-  <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Space Exploration Technologies Corp., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about SpaceX, and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Friday, December 25, 2026: SpaceX details Ukraine Starlink rules as SoftBank signs on for Starlink Mobile V2</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-25/"/>
+    <link rel="enclosure" type="application/pdf" length="831467" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-25/spacex-dispatch-2026-12-25.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-25/</id>
+    <published>2026-12-25T08:00:00-05:00</published>
+    <updated>2026-12-25T09:03:18-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX published a formal statement addressing congressional inquiries over Starlink and Starshield in Ukraine—disclosing more than 350,000 commercial terminals, roughly 3,500 Air Force Starshield Roaming lines restricted to land and sea use, and a mid-October 80-mile-per-hour velocity cap—as Air Force Secretary Troy Meink told Congress the company complied with its contract.&lt;/p&gt;&lt;p&gt;Separately, SoftBank signed a direct-to-device agreement for SpaceX&#x27;s next-generation Starlink Mobile V2 satellites in Japan, Airtel went live with Starlink Mobile in Seychelles, and President and Chief Operating Officer (COO) Gwynne Shotwell reported a 652,598-share charitable donation and a planned 123,970-share option exercise and sale. Vandenberg&#x27;s year-end Falcon 9 manifest shifted, moving Starlink 15-21 to Saturday and USSF-494 to Tuesday; SPCX rose 0.15% to $155.15 on Thursday.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, December 23, 2026: Starship comes home whole: SpaceX catches Ship 43 a day after its booster</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-23/"/>
