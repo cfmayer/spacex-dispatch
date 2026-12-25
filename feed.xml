@@ -5,7 +5,7 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-25T09:03:18-05:00</updated>
+  <updated>2026-12-25T09:44:48-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about SpaceX, and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
@@ -17,6 +17,15 @@
     <published>2026-12-25T08:00:00-05:00</published>
     <updated>2026-12-25T09:03:18-05:00</updated>
     <summary type="html">&lt;p&gt;SpaceX published a formal statement addressing congressional inquiries over Starlink and Starshield in Ukraine—disclosing more than 350,000 commercial terminals, roughly 3,500 Air Force Starshield Roaming lines restricted to land and sea use, and a mid-October 80-mile-per-hour velocity cap—as Air Force Secretary Troy Meink told Congress the company complied with its contract.&lt;/p&gt;&lt;p&gt;Separately, SoftBank signed a direct-to-device agreement for SpaceX&#x27;s next-generation Starlink Mobile V2 satellites in Japan, Airtel went live with Starlink Mobile in Seychelles, and President and Chief Operating Officer (COO) Gwynne Shotwell reported a 652,598-share charitable donation and a planned 123,970-share option exercise and sale. Vandenberg&#x27;s year-end Falcon 9 manifest shifted, moving Starlink 15-21 to Saturday and USSF-494 to Tuesday; SPCX rose 0.15% to $155.15 on Thursday.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Thursday, December 24, 2026: Starlink 15-21 scrubs on an aircraft in the range; SpaceX explains its Ukraine Starlink limits</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-24/"/>
+    <link rel="enclosure" type="application/pdf" length="996789" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-24/spacex-dispatch-2026-12-24.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-24/</id>
+    <published>2026-12-24T08:00:00-05:00</published>
+    <updated>2026-12-25T09:44:48-05:00</updated>
+    <summary type="html">&lt;p&gt;A Falcon 9 carrying 27 Starlink satellites was held at T-30 seconds at Vandenberg Space Force Base on Wednesday afternoon because of an aircraft in the launch danger zone, and &lt;a href=&quot;https://x.com/SpaceflightNow/status/2135879564840800617&quot;&gt;Spaceflight Now&lt;/a&gt; reported that the flight was awaiting a new date. SpaceX later set Saturday, Dec. 26, at 2:18 p.m. EST. At 11:00 a.m. EST Wednesday, SpaceX published a &lt;a href=&quot;https://x.com/SpaceX/status/2135767403476734381&quot;&gt;statement&lt;/a&gt; on Starlink and Starshield in Ukraine, which Elon Musk quoted with the line &quot;Truth is the first casualty in war.&quot;&lt;/p&gt;&lt;p&gt;SpaceX released close-up videos of Tuesday&#x27;s catches of Booster 23 and Ship 43, and Starlink announced service in Seychelles and a SoftBank deal for its next-generation Starlink Mobile satellites. President and Chief Operating Officer (COO) Gwynne Shotwell reported a 652,598-share charitable gift and sales of 123,970 shares in a new filing. Two astronauts began a spacewalk at the International Space Station (ISS) this morning to start replacing a failed cooling pump. SPCX rose 3.03% to $154.91 on Wednesday.&lt;/p&gt;</summary>
   </entry>
   <entry>
     <title>Wednesday, December 23, 2026: Starship comes home whole: SpaceX catches Ship 43 a day after its booster</title>
