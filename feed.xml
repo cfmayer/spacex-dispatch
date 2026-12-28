@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-25T09:44:48-05:00</updated>
+  <updated>2026-12-28T11:16:41-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about SpaceX, and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Monday, December 28, 2026: Falcon 9 ends a 57-day Starlink gap as ANA signs on and Musk details 20-day AI training runs</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-28/"/>
+    <link rel="enclosure" type="application/pdf" length="864591" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-28/spacex-dispatch-2026-12-28.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-28/</id>
+    <published>2026-12-28T08:00:00-05:00</published>
+    <updated>2026-12-28T11:16:41-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX launched 27 Starlink satellites from Vandenberg Space Force Base on Saturday afternoon, ending a 57-day pause in dedicated Falcon 9 Starlink flights after rough seas, an errant aircraft scrub and a Christmas range break (&lt;a href=&quot;https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/&quot;&gt;Spaceflight Now&lt;/a&gt;; &lt;a href=&quot;https://driveteslacanada.ca/news/spacex-resumes-falcon-9-starlink-launches/&quot;&gt;Drive Tesla&lt;/a&gt;). On Friday, All Nippon Airways selected Starlink for free in-flight Wi-Fi across eligible Boeing 787 aircraft starting in 2028 (&lt;a href=&quot;https://driveteslacanada.ca/news/ana-starlink-boeing-787/&quot;&gt;Drive Tesla&lt;/a&gt;).&lt;/p&gt;&lt;p&gt;Over the holiday weekend, Elon Musk detailed SpaceX&#x27;s first-principles C/C++ training stack—cutting 3.6-trillion-parameter training runs on 220,000 GB300 graphics processing units (GPUs) to roughly 20 days—and said SpaceX will transfer two shares to every child whose Trump Account was claimed after last week&#x27;s initial distribution (&lt;a href=&quot;https://x.com/elonmusk/status/2136508265571721228&quot;&gt;Musk on X&lt;/a&gt;; &lt;a href=&quot;https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/&quot;&gt;Teslarati&lt;/a&gt;). In orbit, astronauts installed a spare International Space Station (ISS) coolant pump Sunday with a third spacewalk set for Tuesday.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 25, 2026: SpaceX details Ukraine Starlink rules as SoftBank signs on for Starlink Mobile V2</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-25/"/>
