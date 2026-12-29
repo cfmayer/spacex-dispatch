@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-28T11:16:41-05:00</updated>
+  <updated>2026-12-29T09:17:53-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about SpaceX, and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Tuesday, December 29, 2026: SpaceX wins approval for orbital data centers</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-29/"/>
+    <link rel="enclosure" type="application/pdf" length="1000126" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-29/spacex-dispatch-2026-12-29.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-29/</id>
+    <published>2026-12-29T08:00:00-05:00</published>
+    <updated>2026-12-29T09:17:53-05:00</updated>
+    <summary type="html">&lt;p&gt;The Federal Communications Commission (FCC) on Monday authorized SpaceX&#x27;s Starmind system of up to one million data center satellites. The same day, SpaceX asked the FCC to approve Lunarlink, a 605-satellite communications network for the Moon and the space between Earth and the Moon.&lt;/p&gt;&lt;p&gt;Astronauts began a spacewalk Tuesday morning to finish installing a spare coolant pump on the International Space Station. A Falcon 9 is targeting 8:28 p.m. EST tonight for the US Space Force&#x27;s USSF-494 mission. SPCX closed Monday down 0.44% at $154.47.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, December 28, 2026: Falcon 9 ends a 57-day Starlink gap as ANA signs on and Musk details 20-day AI training runs</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-28/"/>
