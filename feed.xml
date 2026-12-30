@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-29T09:17:53-05:00</updated>
+  <updated>2026-12-30T08:55:34-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about SpaceX, and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Wednesday, December 30, 2026: Weather pushes final SpaceX launch of 2026 into January</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-30/"/>
+    <link rel="enclosure" type="application/pdf" length="574145" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-30/spacex-dispatch-2026-12-30.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-30/</id>
+    <published>2026-12-30T08:00:00-05:00</published>
+    <updated>2026-12-30T08:55:34-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX scrubbed Tuesday&#x27;s launch of the US Space Force&#x27;s USSF-494 mission because of poor weather. The Falcon 9 is now listed for Sunday, Jan. 3. SpaceX also publicly introduced Lunarlink, its proposed communications network for the Moon.&lt;/p&gt;&lt;p&gt;Astronauts completed a spacewalk that restored cooling to the International Space Station. Federal regulators published a correction to the Starmind decision. SPCX closed Tuesday up 0.02% at $154.50.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Tuesday, December 29, 2026: SpaceX wins approval for orbital data centers</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-29/"/>
