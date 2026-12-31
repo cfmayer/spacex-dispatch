@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/spacex-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/"/>
   <id>https://cfmayer.github.io/spacex-dispatch/</id>
-  <updated>2026-12-30T08:55:34-05:00</updated>
+  <updated>2026-12-31T09:09:02-05:00</updated>
   <author><name>The SpaceX Dispatch</name></author>
   <icon>https://cfmayer.github.io/spacex-dispatch/apple-touch-icon.png</icon>
   <rights>The SpaceX Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about SpaceX, and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Thursday, December 31, 2026: SpaceX&#x27;s first launches of 2027 take shape</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-31/"/>
+    <link rel="enclosure" type="application/pdf" length="684242" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-31/spacex-dispatch-2026-12-31.pdf"/>
+    <id>https://cfmayer.github.io/spacex-dispatch/issues/2026-12-31/</id>
+    <published>2026-12-31T08:00:00-05:00</published>
+    <updated>2026-12-31T09:09:02-05:00</updated>
+    <summary type="html">&lt;p&gt;An Amazon Leo launch is now listed for &lt;a href=&quot;https://ll.thespacedevs.com/2.3.0/launches/upcoming/?search=LF-05&quot;&gt;Jan. 7&lt;/a&gt;, which would be SpaceX&#x27;s first flight of the new year. The US Space Force&#x27;s &lt;a href=&quot;https://ll.thespacedevs.com/2.3.0/launches/upcoming/?search=USSF-494&quot;&gt;USSF-494 mission&lt;/a&gt; moved again, from Jan. 3 to Jan. 8.&lt;/p&gt;&lt;p&gt;Elon Musk &lt;a href=&quot;https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/0001104659-26-141783-index.htm&quot;&gt;reported another gift&lt;/a&gt; of 4.1 million SpaceX shares for children&#x27;s accounts and &lt;a href=&quot;https://x.com/elonmusk/status/2138304895585329153&quot;&gt;said&lt;/a&gt; more than 1.2 million Nvidia Blackwell chips are operational. &lt;a href=&quot;https://finance.yahoo.com/quote/SPCX/&quot;&gt;SPCX&lt;/a&gt; closed Wednesday down 2.27% at $151.00.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, December 30, 2026: Weather pushes final SpaceX launch of 2026 into January</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/spacex-dispatch/issues/2026-12-30/"/>
